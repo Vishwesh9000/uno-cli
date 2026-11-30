@@ -6,7 +6,13 @@ import time
 import sys
 import shutil
 
-# special Unicode Art Chars: ─│┌┐└┘
+# special Unicode Art Chars: ─│┌┐└┘├ ┤ ┬ ┴ ┼ █ 
+
+
+title_str = "██    ██  ████   ██   █████         ██████   ██      ██\n" \
+            "██    ██  ██ ██  ██  ██   ██  ████  ██       ██      ██\n" \
+            "██    ██  ██  ██ ██  ██   ██        ██       ██      ██\n" \
+            " ██████   ██   ████   █████         ██████   ██████  ██"
 
 ANSI_CLEAR_SCREEN = "\033[H\033[2J\033[3J"
 ANSI_RESET = "\033[0m"
@@ -534,7 +540,11 @@ def user_select_number_in_range(prompt: str, min: int, max: int):
 
 def print_welcome():
     print(ANSI_CLEAR_SCREEN, end="", flush=True)
-    print("Welcome To Terminal-Based UNO")
+    print()
+    print(title_str)
+    print()
+    print()
+    print("Welcome To Terminal-based UNO")
     print()
     print("Default Settings:")
     print(f"  Number of players: {len(game_settings['players'])}")
